@@ -1,0 +1,1 @@
+Generated from [README.md](https://github.com/BaryoDev/Verdict/blob/master/README.md) and [docs/](https://github.com/BaryoDev/Verdict/tree/master/docs). The repository is the source of truth; fix a page there first. Licensed [MPL-2.0](https://github.com/BaryoDev/Verdict/blob/master/LICENSE).
